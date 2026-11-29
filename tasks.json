@@ -106,25 +106,167 @@
     "difficulty": "Easy",
     "subtopics": [
       {
-        "subtopic": "Формулы",
+        "subtopic": "Комбинаторика 1",
         "tasks": [
-          {"title": "ACMP 893. Хоккей", "url": "https://acmp.ru/index.asp?main=task&id_task=893" },
-          {"title": "ACMP 513. Салаты", "url": "https://acmp.ru/index.asp?main=task&id_task=513" },
-          {"title": "ACMP 281. Игра с монеткой", "url": "https://acmp.ru/index.asp?main=task&id_task=281" },
-          {"title": "ACMP 282. Прямоугольники", "url": "https://acmp.ru/index.asp?main=task&id_task=282" },
-          {"title": "ACMP 328. Точки на костях Домино", "url": "https://acmp.ru/index.asp?main=task&id_task=328" },
-          {"title": "ACMP 462. Числа", "url": "https://acmp.ru/index.asp?main=task&id_task=462" },
-          {"title": "ACMP 171. Количество делителей", "url": "https://acmp.ru/index.asp?main=task&id_task=171", "difficulty": "Medium"},
-          {"title": "ACMP 280. Количество делителей - 2", "url": "https://acmp.ru/index.asp?main=task&id_task=280", "difficulty": "Medium"},
-          {"title": "ACMP 156. Шахматы - 2", "url": "https://acmp.ru/index.asp?main=task&id_task=156", "difficulty": "Medium"},
-          {"title": "ACMP 401. Шары и коробки", "url": "https://acmp.ru/index.asp?main=task&id_task=401", "difficulty": "Medium"},
-          {"title": "ACMP 1014. Обмен", "url": "https://acmp.ru/asp/do/index.asp?main=task&id_course=2&id_section=16&id_topic=21&id_problem=109", "difficulty": "Medium"},
-          {"title": "ACMP 188. День рождения", "url": "https://acmp.ru/index.asp?main=task&id_task=188", "difficulty": "Medium"},
-          {"title": "ACMP 167. Количество треугольников", "url": "https://acmp.ru/index.asp?main=task&id_task=167", "difficulty": "Hard"},
-          {"title": "ACMP 299. Волейбол", "url": "https://acmp.ru/index.asp?main=task&id_task=299", "difficulty": "Hard"},
-          {"title": "ACMP 304. Волейбол - 2", "url": "https://acmp.ru/index.asp?main=task&id_task=304", "difficulty": "Hard"},
-          {"title": "ACMP 158. Великий комбинатор", "url": "https://acmp.ru/index.asp?main=task&id_task=158", "difficulty": "Hard"},
-          {"title": "ACMP 77. Нолики", "url": "https://acmp.ru/index.asp?main=task&id_task=77", "difficulty": "Hard"}
+          {
+            "title": "ACMP 893. Хоккей",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=893"
+          },
+          {
+            "title": "ACMP 513. Салаты",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=513"
+          },
+          {
+            "title": "ACMP 281. Игра с монеткой",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=281"
+          },
+          {
+            "title": "ACMP 282. Прямоугольники",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=282"
+          },
+          {
+            "title": "ACMP 157. Карточки",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=157",
+            "difficulty": "Easy"
+          },
+          {
+            "title": "ACMP 462. Числа",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=462",
+            "difficulty": "Easy"
+          },
+          {
+            "title": "ACMP 1014. Обмен",
+            "url": "https://acmp.ru/asp/do/index.asp?main=task&id_course=2&id_section=16&id_topic=21&id_problem=109",
+            "difficulty": "Easy"
+          },
+          {
+            "title": "ACMP 188. День рождения",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=188",
+            "difficulty": "Easy"
+          },
+          {
+            "title": "ACMP 171. Количество делителей",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=171",
+            "difficulty": "Easy"
+          },
+          {
+            "title": "ACMP 280. Количество делителей - 2",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=280",
+            "difficulty": "Easy"
+          },
+          {
+            "title": "ACMP 158. Великий комбинатор",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=158",
+            "difficulty": "Medium"
+          },
+          {
+            "title": "ACMP 401. Шары и коробки",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=401",
+            "difficulty": "Medium"
+          },
+          {
+            "title": "ACMP 156. Шахматы - 2",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=156",
+            "difficulty": "Medium"
+          },
+          {
+            "title": "ACMP 299. Волейбол",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=299",
+            "difficulty": "Hard"
+          },
+          {
+            "title": "ACMP 304. Волейбол - 2",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=304",
+            "difficulty": "Hard"
+          },
+          {
+            "title": "ACMP 167. Количество треугольников",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=167",
+            "difficulty": "Hard"
+          },
+          {
+            "title": "ACMP 77. Нолики",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=77",
+            "difficulty": "Hard"
+          }
+        ]
+      },
+      {
+        "subtopic": "Комбинаторика 2",
+        "tasks": [
+          {
+            "url": "https://codeforces.com/contest/459/problem/B",
+            "title": "CodeForces 459B. Пашмак и цветы"
+          },
+          {
+            "url": "https://codeforces.com/contest/1674/problem/C",
+            "title": "CodeForces 1674C. Бесконечная замена"
+          },
+          {
+            "url": "https://codeforces.com/contest/131/problem/C",
+            "title": "CodeForces 131C. Весь мир театр"
+          },
+          {
+            "url": "https://codeforces.com/contest/1475/problem/E",
+            "title": "CodeForces 1475E. Рекламное агенство"
+          },
+          {
+            "url": "https://codeforces.com/contest/2025/problem/B",
+            "title": "CodeForces 2025B. Биномиальные коэффиценты, ну типа"
+          },
+          {
+            "url": "https://codeforces.com/contest/1658/problem/B",
+            "title": "CodeForces 1658B. Марин и не взаимно простая перестановка"
+          },
+          {
+            "url": "https://codeforces.com/contest/888/problem/D",
+            "title": "CodeForces 888D. Почти тождественные перестановки"
+          },
+          {
+            "url": "https://codeforces.com/contest/1433/problem/E",
+            "title": "CodeForces 1433E. Два хоровода",
+            "difficulty": "Medium"
+          },
+          {
+            "url": "https://codeforces.com/contest/1462/problem/E1",
+            "title": "CodeForces 1462E1. Близкие наборы (простая версия)",
+            "difficulty": "Medium"
+          },
+          {
+            "url": "https://codeforces.com/contest/1305/problem/C",
+            "title": "CodeForces 1305C. Невозможное вычисление",
+            "difficulty": "Medium"
+          },
+          {
+            "url": "https://codeforces.com/contest/2008/problem/F",
+            "title": "CodeForces 2008F. Коробка Сакурако",
+            "difficulty": "Medium"
+          },
+          {
+            "url": "https://codeforces.com/contest/1999/problem/F",
+            "title": "CodeForces 1999F. Ожидаемая медиана",
+            "difficulty": "Medium"
+          },
+          {
+            "url": "https://codeforces.com/contest/300/problem/C",
+            "title": "CodeForces 300C. Прекрасные числа",
+            "difficulty": "Medium"
+          },
+          {
+            "url": "https://codeforces.com/contest/1288/problem/C",
+            "title": "CodeForces 1288C. Два массива",
+            "difficulty": "Hard"
+          },
+          {
+            "url": "https://codeforces.com/contest/1462/problem/E2",
+            "title": "CodeForces 1462E2. Близкие наборы (сложная версия)",
+            "difficulty": "Hard"
+          },
+          {
+            "url": "https://codeforces.com/contest/1444/problem/B",
+            "title": "CodeForces 1444B. Разбивай и суммируй",
+            "difficulty": "Hard"
+          }
         ]
       }
     ]
