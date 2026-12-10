@@ -301,34 +301,6 @@
           {
             "url": "https://acmp.ru/index.asp?main=task&id_task=415",
             "title": "ACMP 415. Подпись"
-          },
-          {
-            "url": "https://codeforces.com/contest/1996/problem/D",
-            "title": "CodeForces 1996D. Веселье"
-          },
-          {
-            "url": "https://codeforces.com/contest/1244/problem/C",
-            "title": "CodeForces 1244C. Футбольный сезон"
-          },
-          {
-            "url": "https://codeforces.com/contest/1500/problem/A",
-            "title": "CodeForces 1500A. Поеду домой"
-          },
-          {
-            "url": "https://codeforces.com/contest/1537/problem/E1",
-            "title": "CodeForces 1537E1. Удаляй и удлиняй (простая версия)"
-          },
-          {
-            "url": "https://codeforces.com/contest/1400/problem/B",
-            "title": "CodeForces 1400B. Главный герой RPG"
-          },
-          {
-            "url": "https://codeforces.com/contest/863/problem/B",
-            "title": "CodeForces 863B. Сплав каякеров"
-          },
-          {
-            "url": "https://codeforces.com/contest/2010/problem/C1",
-            "title": "CodeForces 2010C1. Ошибка передачи сообщения (простая версия)"
           }
         ]
       },
@@ -385,23 +357,6 @@
             "url": "https://acmp.ru/index.asp?main=task&id_task=154",
             "title": "ACMP 154. Сумма кубов",
             "difficulty": "Medium"
-          },
-          {
-            "url": "https://acmp.ru/index.asp?main=task&id_task=101",
-            "title": "ACMP 101. Магараджа"
-          },
-          {
-            "url": "https://acmp.ru/index.asp?main=task&id_task=366",
-            "title": "ACMP 366. Выражение"
-          },
-          {
-            "url": "https://acmp.ru/asp/do/index.asp?main=task&id_course=2&id_section=16&id_topic=23&id_problem=1032",
-            "title": "ACMP 1098. Шахматная расстановка"
-          },
-          {
-            "title": "ACMP 372. Скобки - 2",
-            "url": "https://acmp.ru/index.asp?main=task&id_task=372",
-            "difficulty": "Easy"
           }
         ]
       },
