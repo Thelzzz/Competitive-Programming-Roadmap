@@ -270,5 +270,156 @@
         ]
       }
     ]
+  },
+  {
+    "category": "Перебор",
+    "difficulty": "Easy",
+    "subtopics": [
+      {
+        "subtopic": "Итеративный перебор",
+        "tasks": [
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=398",
+            "title": "ACMP 398. Сумма - 2"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=24",
+            "title": "ACMP 24. Вырубка деревьев"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=273",
+            "title": "ACMP 273. Вычеркивание"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=317",
+            "title": "ACMP 317. Подарки Деда Мороза"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=325",
+            "title": "ACMP 325. Мы с конем вдвоем по полю пойдем"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=415",
+            "title": "ACMP 415. Подпись"
+          },
+          {
+            "url": "https://codeforces.com/contest/1996/problem/D",
+            "title": "CodeForces 1996D. Веселье"
+          },
+          {
+            "url": "https://codeforces.com/contest/1244/problem/C",
+            "title": "CodeForces 1244C. Футбольный сезон"
+          },
+          {
+            "url": "https://codeforces.com/contest/1500/problem/A",
+            "title": "CodeForces 1500A. Поеду домой"
+          },
+          {
+            "url": "https://codeforces.com/contest/1537/problem/E1",
+            "title": "CodeForces 1537E1. Удаляй и удлиняй (простая версия)"
+          },
+          {
+            "url": "https://codeforces.com/contest/1400/problem/B",
+            "title": "CodeForces 1400B. Главный герой RPG"
+          },
+          {
+            "url": "https://codeforces.com/contest/863/problem/B",
+            "title": "CodeForces 863B. Сплав каякеров"
+          },
+          {
+            "url": "https://codeforces.com/contest/2010/problem/C1",
+            "title": "CodeForces 2010C1. Ошибка передачи сообщения (простая версия)"
+          }
+        ]
+      },
+      {
+        "subtopic": "Рекурсивный перебор",
+        "tasks": [
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=350",
+            "title": "ACMP 350. Перестановки"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=355",
+            "title": "ACMP 355. Перестановки - 2"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=31",
+            "title": "ACMP 31. Неподвижные точки"
+          },
+          {
+            "title": "ACMP 498. K-перестановки",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=498",
+            "difficulty": "Easy"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=71",
+            "title": "ACMP 71. Две кучки камней"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=153",
+            "title": "ACMP 153. Монетки - 2"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=835",
+            "title": "ACMP 835. Задача о рюкзаке"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=16",
+            "title": "ACMP 16. Лесенка"
+          },
+          {
+            "url": "https://acmp.ru/asp/do/index.asp?main=task&id_course=1&id_section=9&id_topic=123&id_problem=2148",
+            "title": "ACMP 1998. Германн и рулетка"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=365",
+            "title": "ACMP 365. Разложение на слагаемые"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=346",
+            "title": "ACMP 346. Сумма двух чисел",
+            "difficulty": "Medium"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=154",
+            "title": "ACMP 154. Сумма кубов",
+            "difficulty": "Medium"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=101",
+            "title": "ACMP 101. Магараджа"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=366",
+            "title": "ACMP 366. Выражение"
+          },
+          {
+            "url": "https://acmp.ru/asp/do/index.asp?main=task&id_course=2&id_section=16&id_topic=23&id_problem=1032",
+            "title": "ACMP 1098. Шахматная расстановка"
+          },
+          {
+            "title": "ACMP 372. Скобки - 2",
+            "url": "https://acmp.ru/index.asp?main=task&id_task=372",
+            "difficulty": "Easy"
+          }
+        ]
+      },
+      {
+        "subtopic": "Мемоизация",
+        "locked": true,
+        "lockReason": "Откроется после следующего занятия",
+        "tasks": [
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=906",
+            "title": "ACMP 906. Функция - 2"
+          },
+          {
+            "url": "https://acmp.ru/index.asp?main=task&id_task=923",
+            "title": "ACMP 923. Легион"
+          }
+        ]
+      }
+    ]
   }
 ]
